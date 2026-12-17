@@ -217,7 +217,8 @@ function addToHistory(text) {
 
 function showHistory() {
     var list = document.getElementById("history-select");
-    
+        list.innerHTML = '<option value="">History</option>'; 
+
     for (var i = 0; i < historyArr.length; i++) {
         var opt = document.createElement("option");
         opt.value = historyArr[i].split(" = ")[1];
