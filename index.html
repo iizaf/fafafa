@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <button class="size" id="dark-mod" onclick="darkmode()">🌙</button>
+    
+    <select class="history" id="history-select" onchange="selectHistoryItem()">
+    <option value="">-- History --</option>
+    </select>
+    <button class="clearhistory" type="button" onclick="clearHistory()">Clear History</button>
+
+
+
+
+    <div class="calculator">
+        <input class="bar" type="text" id="display" disabled>
+        <div class="keys">
+            <button onclick="addNumber(1)">1</button>
+            <button onclick="addNumber(2)">2</button>
+            <button onclick="addNumber(3)">3</button>
+            <button onclick="addNumber(4)">4</button>
+            <button onclick="addNumber(5)">5</button>
+            <button onclick="addNumber(6)">6</button>
+            <button onclick="addNumber(7)">7</button>
+            <button onclick="addNumber(8)">8</button>
+            <button onclick="addNumber(9)">9</button>
+            <button onclick="addNumber(0)">0</button>
+            <button onclick="calculate()">=</button>
+            <button onclick="addNumber('-')">-</button>
+            <button onclick="addNumber('+')">+</button>
+            <button onclick="addNumber('*')">x</button>
+            <button onclick="addNumber('/')">÷</button>
+            <button onclick="addNumber('.')">.</button>
+            <button onclick="percent()">%</button>
+            <button onclick="toggleSign('')">±</button>
+            <button onclick="clearDisplay()">C</button>
+            <button onclick="deleteLast()">⌫</button>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
